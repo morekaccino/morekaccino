@@ -19,7 +19,7 @@
       <stop offset="100%" stop-color="#F3ECDF"/>
     </linearGradient>
     <style>
-      .kicker { font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 14px; letter-spacing: 3.4px; fill: #A96A10; fill-opacity: 0.95; }
+      .kicker { font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 14px; letter-spacing: 3.4px; fill: #8A5209; }
       .name { font-family: Georgia, "Times New Roman", serif; font-size: 82px; letter-spacing: -1.5px; fill: #17130E; }
       .mono { font-family: Georgia, "Times New Roman", serif; font-size: 250px; letter-spacing: 4px; fill: none; stroke: #A96A10; stroke-opacity: 0.18; stroke-width: 1.2; }
       .scan { animation: sweep 18s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
@@ -47,7 +47,7 @@
 
   <text x="1132" y="232" text-anchor="end" class="mono">MK</text>
 
-  <circle cx="73" cy="91" r="4" fill="#A96A10" class="dot"/>
+  <circle cx="73" cy="91" r="4" fill="#8A5209" class="dot"/>
   <text x="94" y="96" class="kicker">SENIOR SOFTWARE ENGINEER · TORONTO</text>
 
   <text x="70" y="182" class="name">Mohamad Kazemi</text>
