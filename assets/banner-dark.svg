@@ -1,0 +1,62 @@
+<svg viewBox="0 0 1200 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t">
+  <title id="t">Mohamad Kazemi, senior software engineer in Toronto</title>
+  <defs>
+    <radialGradient id="glow" cx="8%" cy="0%" r="85%">
+      <stop offset="0%" stop-color="#E9A13B" stop-opacity="0.10"/>
+      <stop offset="55%" stop-color="#E9A13B" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#E9A13B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E9A13B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E9A13B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#E9A13B" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#E9A13B" opacity="0.028"/>
+    </pattern>
+    <radialGradient id="vignette" cx="50%" cy="45%" r="75%">
+      <stop offset="60%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.55"/>
+    </radialGradient>
+    <style>
+      .kicker { font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 14px; letter-spacing: 3.4px; fill: #E9A13B; fill-opacity: 0.92; }
+      .name { font-family: Georgia, "Times New Roman", serif; font-size: 82px; letter-spacing: -1.5px; fill: #F2ECE1; }
+      .mono { font-family: Georgia, "Times New Roman", serif; font-size: 250px; letter-spacing: 4px; fill: none; stroke: #E9A13B; stroke-opacity: 0.16; stroke-width: 1.2; }
+      .scan { animation: sweep 18s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .dot { animation: pulse 4.5s ease-in-out infinite; }
+      @keyframes sweep {
+        0%   { transform: translateX(-240px); opacity: 0; }
+        10%  { opacity: 1; }
+        85%  { opacity: 1; }
+        100% { transform: translateX(1200px); opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.35; }
+        50%      { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .scan { animation: none; opacity: 0; }
+        .dot  { animation: none; opacity: 0.8; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="280" fill="#0B0A08"/>
+  <rect width="1200" height="280" fill="url(#glow)"/>
+  <rect width="1200" height="280" fill="url(#scan)"/>
+  <rect width="1200" height="280" fill="url(#vignette)"/>
+
+  <text x="1132" y="232" text-anchor="end" class="mono">MK</text>
+
+  <circle cx="73" cy="91" r="4" fill="#E9A13B" class="dot"/>
+  <text x="94" y="96" class="kicker">SENIOR SOFTWARE ENGINEER · TORONTO</text>
+
+  <text x="70" y="182" class="name">Mohamad Kazemi</text>
+
+  <rect x="72" y="210" width="96" height="1" fill="#E9A13B" fill-opacity="0.5"/>
+
+  <rect x="0" y="279" width="1200" height="1" fill="#E9A13B" fill-opacity="0.10"/>
+  <g class="scan">
+    <rect x="-240" y="278" width="240" height="2" fill="url(#beam)"/>
+  </g>
+</svg>
